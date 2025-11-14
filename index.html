@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Організація онлайн-навчання</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .result {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h3>Розрахунок вартості участі у вебінарі</h3>
+    <p>Базова участь: <strong>200 грн</strong></p>
+    <p>Запис вебінару: <strong>100 грн</strong></p>
+    <p class="result" id="total"></p>
+    <script>
+        let base = 200;
+        let recording = 100;
+        let total = base + recording;
+        alert("Вартість участі: " + total + " грн");
+        document.getElementById("total").textContent =
+            "Загальна вартість: " + total + " грн";
+    </script>
+</body>
+</html>
